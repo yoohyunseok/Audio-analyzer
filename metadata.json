@@ -1,0 +1,6 @@
+{
+  "name": "Audio Analyzer",
+  "description": "A high-performance spectral analyzer and chord progression visualization dashboard for audio engineers and music producers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
